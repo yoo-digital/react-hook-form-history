@@ -16,6 +16,8 @@ permissions:
 jobs:
   # Unprivileged: installs and runs dependency code, uploads the built site.
   build:
+    # Only main deploys, even via workflow_dispatch (the github-pages environment also allows only main).
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
