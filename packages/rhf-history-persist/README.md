@@ -7,6 +7,8 @@ Draft persistence for [`@yoo-digital/rhf-history`](https://www.npmjs.com/package
 [![CI](https://github.com/yoo-digital/react-hook-form-history/actions/workflows/ci.yml/badge.svg)](https://github.com/yoo-digital/react-hook-form-history/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/@yoo-digital/rhf-history-persist)](https://github.com/yoo-digital/react-hook-form-history/blob/main/LICENSE)
 
+**[Live demo](https://yoo-digital.github.io/react-hook-form-history/)**
+
 ## Why
 
 - **Undo survives a reload.** Restores the form values and the undo/redo stacks recorded by `@yoo-digital/rhf-history`, so undo keeps working after a refresh.
@@ -310,7 +312,7 @@ Built in: `createMemoryStorage()` (tests, SSR; clones on save and load) and `nul
 
 ## Example
 
-A runnable demo (profile form with draft persistence and revision recovery) lives in [`examples/react-vite`](https://github.com/yoo-digital/react-hook-form-history/tree/main/examples/react-vite).
+A runnable demo (profile form with draft persistence and revision recovery) runs at [yoo-digital.github.io/react-hook-form-history](https://yoo-digital.github.io/react-hook-form-history/); its source lives in [`examples/react-vite`](https://github.com/yoo-digital/react-hook-form-history/tree/main/examples/react-vite).
 
 ## License
 

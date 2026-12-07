@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 import { useTheme } from '@/hooks/useTheme';
 
-const GITHUB_URL = 'https://github.com/yoo-digital/react-hook-form-history';
+export const GITHUB_URL = 'https://github.com/yoo-digital/react-hook-form-history';
 const NPM_URL = 'https://www.npmjs.com/package/@yoo-digital/rhf-history';
 
 export function SiteHeader(): JSX.Element {
@@ -17,11 +17,11 @@ export function SiteHeader(): JSX.Element {
       <div className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-4 pt-5 pb-12 sm:px-6 sm:pb-16">
         <div className="flex items-center justify-between gap-2">
           <a
-            href="/"
+            href={import.meta.env.BASE_URL}
             className="flex items-center gap-2 text-xs font-semibold whitespace-nowrap sm:text-sm"
           >
             <img
-              src="/favicon.svg"
+              src={`${import.meta.env.BASE_URL}favicon.svg`}
               alt=""
               className="size-5"
             />
@@ -38,6 +38,16 @@ export function SiteHeader(): JSX.Element {
           <p className="max-w-xl text-sm/relaxed text-muted-foreground">
             Undo and redo for react-hook-form. It stores small patches instead of snapshots, so the
             history stays cheap on huge forms, and drafts survive a reload through IndexedDB.
+          </p>
+          <p className="text-sm">
+            <a
+              href={GITHUB_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="font-medium underline underline-offset-4 hover:text-muted-foreground"
+            >
+              Docs and source on GitHub
+            </a>
           </p>
         </div>
       </div>

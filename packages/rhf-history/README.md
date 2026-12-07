@@ -7,6 +7,8 @@ Undo/redo for [react-hook-form](https://react-hook-form.com) that stays fast on 
 [![CI](https://github.com/yoo-digital/react-hook-form-history/actions/workflows/ci.yml/badge.svg)](https://github.com/yoo-digital/react-hook-form-history/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/@yoo-digital/rhf-history)](https://github.com/yoo-digital/react-hook-form-history/blob/main/LICENSE)
 
+**[Live demo](https://yoo-digital.github.io/react-hook-form-history/)**
+
 ## Why
 
 - **Form-wide undo/redo.** One history for the whole form, driven by buttons and <kbd>Cmd/Ctrl+Z</kbd>, <kbd>Cmd/Ctrl+Shift+Z</kbd> and <kbd>Ctrl+Y</kbd>. It replaces the browser's per-input undo inside the form.
@@ -223,7 +225,7 @@ Paths use react-hook-form's dot syntax (`skills.0.label`).
 
 ## Example
 
-A runnable demo (field array, a large-form stress test, plus draft persistence via `@yoo-digital/rhf-history-persist`) lives in [`examples/react-vite`](https://github.com/yoo-digital/react-hook-form-history/tree/main/examples/react-vite).
+A runnable demo (field array, a large-form stress test, plus draft persistence via `@yoo-digital/rhf-history-persist`) runs at [yoo-digital.github.io/react-hook-form-history](https://yoo-digital.github.io/react-hook-form-history/); its source lives in [`examples/react-vite`](https://github.com/yoo-digital/react-hook-form-history/tree/main/examples/react-vite).
 
 ## License
 
