@@ -4,7 +4,7 @@ import { useState, type JSX } from 'react';
 import { flushSync } from 'react-dom';
 import { DraftInspector } from '@/components/DraftInspector';
 import { HowItWorks } from '@/components/HowItWorks';
-import { GITHUB_URL, SiteHeader } from '@/components/SiteHeader';
+import { SiteHeader } from '@/components/SiteHeader';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Button } from '@/components/ui/button';
 import { Kbd, KbdGroup } from '@/components/ui/kbd';
@@ -54,15 +54,7 @@ function App(): JSX.Element {
         <HowItWorks />
       </main>
       <footer className="border-t py-6 text-center text-xs text-muted-foreground">
-        MIT licensed. Built with react-hook-form, valibot and shadcn/ui.{' '}
-        <a
-          href={GITHUB_URL}
-          target="_blank"
-          rel="noreferrer"
-          className="underline underline-offset-4 hover:text-foreground"
-        >
-          View on GitHub
-        </a>
+        MIT licensed. Built with react-hook-form, valibot and shadcn/ui.
       </footer>
       <Toaster
         theme={theme}

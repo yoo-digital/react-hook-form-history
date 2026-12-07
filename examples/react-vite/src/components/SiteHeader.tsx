@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 import { useTheme } from '@/hooks/useTheme';
 
-export const GITHUB_URL = 'https://github.com/yoo-digital/react-hook-form-history';
+const GITHUB_URL = 'https://github.com/yoo-digital/react-hook-form-history';
 const NPM_URL = 'https://www.npmjs.com/package/@yoo-digital/rhf-history';
 
 export function SiteHeader(): JSX.Element {
