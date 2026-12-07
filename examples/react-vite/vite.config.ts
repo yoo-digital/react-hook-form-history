@@ -6,6 +6,8 @@ import { defineConfig } from 'vitest/config';
 
 // https://vite.dev/config/
 export default defineConfig({
+  // GitHub Pages serves the demo under /<repo>/ (set by .github/workflows/pages.yml); dev, preview and e2e use /.
+  base: process.env.BASE_PATH ?? '/',
   plugins: [react(), tailwindcss()],
   // Resolve workspace packages to their TypeScript sources: no prebuild, HMR across packages.
   resolve: {
